@@ -1,66 +1,30 @@
-<h1 align="center">👨‍💻 Luciano Simão</h1>
+# Luciano Simão
 
-<p align="center">
-Backend Developer | Java & Spring Boot
-</p>
+Desenvolvedor back-end Java em formação · Ciência da Computação (UNIP) · São José do Rio Preto, SP
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/luciano-simao-de-souza-junior-562922389/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:seuemail@email.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+## Sobre
 
----
+Estudo Ciência da Computação na UNIP e foco em back-end com Java e Spring Boot. Gosto de regra de negócio de verdade: mensalidade que não pode ser cobrada duas vezes, caixa que precisa fechar, tabela de torneio que precisa ser justa.
 
-## 🚀 Sobre mim
+## O que já fiz
 
-Sou estudante de Ciência da Computação com foco em desenvolvimento backend e construção de sistemas orientados a regras de negócio.
+- **Back-end de um sistema de gestão para um professor de redação** (Spring Boot, MySQL, JWT), num time de sete pessoas. Matrículas com valor individual, mensalidades por competência e rotinas agendadas. O projeto parou antes de o front-end ficar pronto.
+- **Sistema de gestão da Arena Resenha Beach** (Node.js e SQLite) e **sistema de torneios** (React), usados na arena. Feitos com apoio de IA; cuidei dos requisitos, da revisão e da instalação.
+- **Alfabetização Divertida**, jogo web para uma pesquisa de mestrado da UNESP.
 
-Tenho experiência prática com:
+## Repositórios de estudo
 
-- Java e Spring Boot
-- APIs REST
-- Modelagem de banco de dados relacional (MySQL)
-- JPA / Hibernate
-- Arquitetura em camadas
-- Conceitos de SOLID e Design Patterns
-- Arquitetura Hexagonal
+- `java-hexagonal-architecture`: Ports & Adapters com a regra de negócio isolada do framework.
+- `java-design-patterns`: padrões de projeto em Java, um exemplo por padrão.
+- `mini-springboot`: um mini Spring feito do zero para entender o framework por dentro.
+- `java-backend-advanced`: estudos de Spring Boot, validação, segurança e persistência.
 
-Atualmente participo de um projeto real em grupo para desenvolvimento de um sistema completo, aplicando conceitos de engenharia de software na prática.
+## Stack
 
----
+Java · Spring Boot · Spring Data JPA · Spring Security (JWT) · MySQL · Git
 
-## 🧠 Tecnologias
+Também: HTML, CSS e JavaScript
 
-### Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-Hibernate-blue?style=for-the-badge)
+## Contato
 
-### Banco de Dados
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Front-end (estudos)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-
-### Ferramentas
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-## 📂 Principais Repositórios
-
-- 🔹 java-hexagonal-architecture
-- 🔹 java-design-patterns
-- 🔹 java-backend-advanced
-- 🔹 TrueDev_Project
-
----
-
-## 📈 Objetivo
-
-Evoluir como desenvolvedor backend, construindo sistemas escaláveis, organizados e orientados a domínio.
+[LinkedIn](https://www.linkedin.com/in/luciano-simao-de-souza-junior-562922389/)
